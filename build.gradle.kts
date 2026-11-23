@@ -42,10 +42,15 @@ fun String.substringAfterMarkdownFrontMatter(): String {
     return this.substringAfter("---").substringAfter("---")
 }
 
-val privacyInfo =
+val privacyInfoGerman =
     File("website/content/privacy.de-DE.md").readText().substringAfterMarkdownFrontMatter()
-val imprint =
+val privacyInfoEnglish =
+    File("website/content/privacy.en-US.md").readText().substringAfterMarkdownFrontMatter()
+
+val imprintGerman =
     File("website/content/imprint.de-DE.md").readText().substringAfterMarkdownFrontMatter()
+val imprintEnglish =
+    File("website/content/imprint.en-US.md").readText().substringAfterMarkdownFrontMatter()
 
 group = "de.connect2x"
 version = appSuffixedVersion
@@ -94,8 +99,10 @@ registerMultiplatformLicensesTasks { licenseTask, target, variant ->
                 override val appId: String = "$appId"
                 override val oAuth2ClientUrl: String = "$appHomepage"
                 override val licenses: String = $quotes$licencesString$quotes
-                override val privacyInfo: String = $quotes$privacyInfo$quotes
-                override val imprint: String = $quotes$imprint$quotes
+                override val privacyInfoEnglish: String = $quotes$privacyInfoEnglish$quotes
+                override val privacyInfoGerman: String = $quotes$privacyInfoGerman$quotes
+                override val imprintEnglish: String = $quotes$imprintEnglish$quotes
+                override val imprintGerman: String = $quotes$imprintGerman$quotes
             }
         """.trimIndent()
                 outputFile.asFile.apply {

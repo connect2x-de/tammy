@@ -5,8 +5,11 @@ import de.connect2x.tammy.generated.resources.status_icon
 import de.connect2x.trixnity.messenger.abi.TrixnityMessengerPrivateApi
 import de.connect2x.trixnity.messenger.compose.view.DrawableResourceAppIcon
 import de.connect2x.trixnity.messenger.compose.view.composeViewModule
+import de.connect2x.trixnity.messenger.compose.view.i18n.I18nView
 import de.connect2x.trixnity.messenger.compose.view.typography.nunito.addNunitoThemeTypography
 import de.connect2x.trixnity.messenger.i18n.DefaultLanguages
+import de.connect2x.trixnity.messenger.i18n.DefaultLanguages.DE
+import de.connect2x.trixnity.messenger.i18n.DefaultLanguages.EN
 import de.connect2x.trixnity.messenger.i18n.I18n
 import de.connect2x.trixnity.messenger.i18n.Languages
 import de.connect2x.trixnity.messenger.i18n.platformGetSystemLangModule
@@ -23,8 +26,6 @@ fun MatrixMultiMessengerConfiguration.tammyConfiguration(
     appName = BuildConfig.appName
     appId = BuildConfig.appId
     appVersion = BuildConfig.version
-    privacyInfo = BuildConfig.privacyInfo
-    imprint = BuildConfig.imprint
     licenses = BuildConfig.licenses
     icon = DrawableResourceAppIcon(Res.drawable.status_icon)
     sendLogsEmailAddress = null
@@ -63,7 +64,24 @@ fun MatrixMultiMessengerConfiguration.tammyConfiguration(
     messengerConfiguration {
         modulesFactories += listOf(
             { composeViewModule(this) },
-            ::tammyThemeModule
+            ::tammyThemeModule,
+            {
+                module {
+                    single<I18nView> {
+                        object : I18nView(get(), get(), get(), get<TimeZone>()) {
+                            override fun privacyPolicyUrl(): String = translate {
+                                DE - BuildConfig.privacyInfoGerman
+                                EN - BuildConfig.privacyInfoEnglish
+                            }
+
+                            override fun imprintUrl(): String = translate {
+                                DE - BuildConfig.imprintGerman
+                                EN - BuildConfig.imprintEnglish
+                            }
+                        }
+                    }
+                }
+            }
         )
         when (BuildConfig.flavor) {
             Flavor.PROD -> {
