@@ -19,6 +19,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 
 ### Fixed
 
+- Isolate the Yarn cache per CI job
+
 ### Security
 
 ## 26.11.0
