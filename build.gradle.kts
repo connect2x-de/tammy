@@ -625,13 +625,13 @@ flatpak {
 
     flatpakDependencies.set(
         mapOf(
-            "runtime/org.freedesktop.Sdk/x86_64/25.08" to "b90ed309cc1d505dea48b6a2121c5dcfac22868120eee643b0596d31f96b9bb8",
-            "runtime/org.freedesktop.Platform.GL.default/x86_64/25.08" to "bcfd828b0c4739753cadb31964f8c1b0f90c8d2bed79bda2c2760438eb48c4b3",
-            "runtime/org.freedesktop.Sdk.Locale/x86_64/25.08" to "f9c16fbfae8deef61444ffc222c3bf03309cef5a78041c3fcb81644edbe0b678",
-            "runtime/org.freedesktop.Platform.codecs-extra/x86_64/25.08-extra" to "3f422b5306e0c1a1c6855fb36eeff26237d9d9c9a0abcb6d35bd9555ea75efed",
-            "runtime/org.freedesktop.Platform.GL.default/x86_64/25.08-extra" to "37b03bfd88271f49ba6eaa00c07155716870497c66759972bc81d67153e35138",
-            "runtime/org.freedesktop.Platform/x86_64/25.08" to "bd44a6230581917d04f89812a4c21090c304d390edb73995af1c2f9fd8abf4e8",
-            "runtime/org.freedesktop.Platform.Locale/x86_64/25.08" to "084eff7344f995ade230f234d74e3ee0af227eacff65f2d72cec25078783b03f",
+            "runtime/org.freedesktop.Sdk/x86_64/25.08" to "d37a58bd1c9164153972e2aa59153edf8b9b8593079931f146943a76fe8fb320",
+            "runtime/org.freedesktop.Platform.GL.default/x86_64/25.08" to "faea141e54b9c74e75d571e3b001d6a80f2b6757221fd8f29b937ff2486ee2b9",
+            "runtime/org.freedesktop.Sdk.Locale/x86_64/25.08" to "6babc3b7aff48b7237891acf60877f2219cd893b1f66463dc54f3557e702954e",
+            "runtime/org.freedesktop.Platform.codecs-extra/x86_64/25.08-extra" to "3bf3b955b0227dc63cc89d9b450a03559cf0700b6e04eeb08964d39642dc58ad",
+            "runtime/org.freedesktop.Platform.GL.default/x86_64/25.08-extra" to "ea550d0bdbaa416e3b9dbd51a55f5f73612e7c3fe9b1d3733791ed4004f3020b",
+            "runtime/org.freedesktop.Platform/x86_64/25.08" to "d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef",
+            "runtime/org.freedesktop.Platform.Locale/x86_64/25.08" to "2c242953ed891c402f6443e122bb210d2fcc0202083ab53e3db36c19f29f8cc4",
         )
     )
 
