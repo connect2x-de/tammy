@@ -625,13 +625,14 @@ flatpak {
 
     flatpakDependencies.set(
         mapOf(
-            "runtime/org.freedesktop.Sdk/x86_64/25.08" to "d37a58bd1c9164153972e2aa59153edf8b9b8593079931f146943a76fe8fb320",
-            "runtime/org.freedesktop.Platform.GL.default/x86_64/25.08" to "faea141e54b9c74e75d571e3b001d6a80f2b6757221fd8f29b937ff2486ee2b9",
-            "runtime/org.freedesktop.Sdk.Locale/x86_64/25.08" to "6babc3b7aff48b7237891acf60877f2219cd893b1f66463dc54f3557e702954e",
-            "runtime/org.freedesktop.Platform.codecs-extra/x86_64/25.08-extra" to "3bf3b955b0227dc63cc89d9b450a03559cf0700b6e04eeb08964d39642dc58ad",
-            "runtime/org.freedesktop.Platform.GL.default/x86_64/25.08-extra" to "ea550d0bdbaa416e3b9dbd51a55f5f73612e7c3fe9b1d3733791ed4004f3020b",
-            "runtime/org.freedesktop.Platform/x86_64/25.08" to "d7954c51f78a8b34e20a4d01942bd7b4881982cb5563371b3cec9c9b4134ebef",
-            "runtime/org.freedesktop.Platform.Locale/x86_64/25.08" to "2c242953ed891c402f6443e122bb210d2fcc0202083ab53e3db36c19f29f8cc4",
+            "runtime/org.freedesktop.Sdk/x86_64/26.08" to "70c90e913d4355dc4295e354e5ea9e163317782fbbf9795ece52f96079637dce",
+            "runtime/org.freedesktop.Platform.GL.default/x86_64/26.08" to "6e13eeacd3ed93efc87c7650b7eceae608b0cf9b755508f93fa855604c0e50f1",
+            "runtime/org.freedesktop.Sdk.Locale/x86_64/26.08" to "5ad2efc5ffbda167096839e410e65208212661dfa0a1fa10fd05eb24c90bc919",
+            "runtime/org.freedesktop.Platform.codecs-extra/x86_64/26.08-extra" to "489bb3dc0967e14c50213a9b64724fa2ff16e41a592af1191e779979257e8db2",
+            "runtime/org.freedesktop.Platform.amd.amf/x86_64/26.08" to "795f3ee9b5658ab88a387ac1695fe9da3e14440f9af011816d9588510771e34f",
+            "runtime/org.freedesktop.Platform.GL.default/x86_64/26.08-extra" to "1e76ee77484e8429c4324539f9994133cd1adee577534193e85ebf5055f3242f",
+            "runtime/org.freedesktop.Platform/x86_64/26.08" to "55c0997eecae4eeeb6701b6f95c830388eee17280bb4d9e48f5e50368200188b",
+            "runtime/org.freedesktop.Platform.Locale/x86_64/26.08" to "557338797c901f501857b534e7b6433289e1183535e2280726acf4557693098c",
         )
     )
 
