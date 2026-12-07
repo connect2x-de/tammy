@@ -73,6 +73,16 @@ val buildFlavor =
 registerMultiplatformLicensesTasks { licenseTask, target, variant ->
     // TODO: move this into c2x-conventions eventually
     val targetName = target.targetName
+    val licenseFile = licenseTask.flatMap { it.outputFile }
+    val appId = appId
+    val appSuffixedVersion = appSuffixedVersion
+    val buildFlavor = buildFlavor
+    val appName = appName
+    val appHomepage = appHomepage
+    val imprintGerman = imprintGerman
+    val imprintEnglish = imprintEnglish
+    val privacyInfoGerman = privacyInfoGerman
+    val privacyInfoEnglish = privacyInfoEnglish
     val buildConfigTask =
         tasks.register("generateBuildConfig${targetName.capitalized()}${variant.capitalized()}") {
             dependsOn(licenseTask)
@@ -84,7 +94,7 @@ registerMultiplatformLicensesTasks { licenseTask, target, variant ->
                     .dir(appId.replace(".", "/"))
                     .file("BuildConfig.kt")
                 val quotes = "\"\"\""
-                val licencesString = licenseTask.get().outputFile.get().asFile.readText()
+                val licencesString = licenseFile.get().asFile.readText()
                     .replace("$", "\${'$'}")
                     .replace(quotes, "")
 
@@ -93,7 +103,7 @@ registerMultiplatformLicensesTasks { licenseTask, target, variant ->
             package $appId
 
             actual val BuildConfig: CommonBuildConfig = object : CommonBuildConfig {
-                override val version: String = "$version"
+                override val version: String = "$appSuffixedVersion"
                 override val flavor: Flavor = Flavor.valueOf("$buildFlavor")
                 override val appName: String = "$appName"
                 override val appId: String = "$appId"
