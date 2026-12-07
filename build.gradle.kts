@@ -43,14 +43,14 @@ fun String.substringAfterMarkdownFrontMatter(): String {
 }
 
 val privacyInfoGerman =
-    File("website/content/privacy.de-DE.md").readText().substringAfterMarkdownFrontMatter()
+    file("website/content/privacy.de-DE.md").readText().substringAfterMarkdownFrontMatter()
 val privacyInfoEnglish =
-    File("website/content/privacy.en-US.md").readText().substringAfterMarkdownFrontMatter()
+    file("website/content/privacy.en-US.md").readText().substringAfterMarkdownFrontMatter()
 
 val imprintGerman =
-    File("website/content/imprint.de-DE.md").readText().substringAfterMarkdownFrontMatter()
+    file("website/content/imprint.de-DE.md").readText().substringAfterMarkdownFrontMatter()
 val imprintEnglish =
-    File("website/content/imprint.en-US.md").readText().substringAfterMarkdownFrontMatter()
+    file("website/content/imprint.en-US.md").readText().substringAfterMarkdownFrontMatter()
 
 group = "de.connect2x"
 version = appSuffixedVersion
