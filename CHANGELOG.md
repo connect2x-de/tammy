@@ -17,7 +17,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 
 ### Fixed
 
-- Internal: iOS release keychain handling
+- Internal: iOS release keychain handling 
 
 ### Security
 
