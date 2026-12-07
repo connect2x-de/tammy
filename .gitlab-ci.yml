@@ -100,7 +100,6 @@ compile:macos-arm64:
       - "build/compose"
   before_script:
     - echo $APPLE_KEYCHAIN_FILE_BASE64 | base64 --decode > apple_keychain.keychain
-    - security list-keychains -d user -s "$(realpath apple_keychain.keychain)"
     - security unlock-keychain -p $APPLE_KEYCHAIN_PASSWORD "$(realpath apple_keychain.keychain)"
     - security set-keychain-settings -t 600 "$(realpath apple_keychain.keychain)"
   script:
@@ -308,9 +307,9 @@ publish:release:ios:
     - xcodebuild -version # might help to identify differences in local and remote XCode versions
   script:
     - ./gradlew iosMarketingVersion
-    - fastlane ios beta --verbose
+    - IOS_KEYCHAIN_PASSWORD="$(openssl rand -hex 32)" fastlane ios beta
   after_script:
-    - fastlane ios cleanup --verbose # removes fastlane setup like the temp keychain
+    - fastlane ios cleanup --verbose
     - rm tammy.mobileprovision dev.cer dev.p12 dist.cer dist.p12 AuthKey_9C3783X4A3.p8
 
 publish:release:gitlab:
