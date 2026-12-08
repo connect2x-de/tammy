@@ -18,6 +18,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 ### Fixed
 
 - Internal: iOS release keychain handling 
+- Internal: make gradle scripts compatible with the configuration cache
 
 ### Security
 
